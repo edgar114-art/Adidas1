@@ -1,0 +1,22 @@
+body{
+
+margin-bottom: 80px;
+}
+
+
+.pages-header{
+	margin-top: 0;
+}
+
+.panel-body{
+	padding-top: 0;
+}
+
+.featuredImg {
+	margin-bottom: 15px;
+}
+
+font-family: Times New Roman
+.collapse {
+	display: block;
+}
